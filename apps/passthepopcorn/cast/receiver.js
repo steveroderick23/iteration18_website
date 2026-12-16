@@ -21,17 +21,20 @@ const details = {
   overview: document.getElementById('details-overview'),
 };
 
+// Set only while the card is due to hide by itself.
 let hideTimer = null;
 
 function showDetails(forMs) {
   if (!details.title.textContent) return;
   details.root.hidden = false;
   clearTimeout(hideTimer);
+  hideTimer = null;
   if (forMs) hideTimer = setTimeout(hideDetails, forMs);
 }
 
 function hideDetails() {
   clearTimeout(hideTimer);
+  hideTimer = null;
   details.root.hidden = true;
 }
 
