@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pass The Popcorn</title>
+    <!-- Google's Cast receiver framework. It only runs on a Cast device. -->
+    <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+    <link rel="stylesheet" href="receiver.css" />
+  </head>
+  <body>
+    <cast-media-player></cast-media-player>
+
+    <!-- What is playing: shown when it starts and while it is paused. -->
+    <section id="details" class="details" hidden>
+      <img id="details-poster" class="details-poster" alt="" hidden />
+      <div class="details-text">
+        <p class="details-brand">Pass The Popcorn</p>
+        <h1 id="details-title"></h1>
+        <p id="details-subtitle" class="details-subtitle"></p>
+        <p id="details-overview" class="details-overview"></p>
+      </div>
+    </section>
+
+    <script src="receiver.js"></script>
+  </body>
+</html>
